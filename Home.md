@@ -14,11 +14,11 @@ For details on deadlines, etc, check out the [course overview](https://github.co
 
 ## Lectures
 
-* **[Before week 1: Python BootCamp.]()** Python is the key tool we use in this class. If you don't feel 100% comfortable with Python, this notebook offers a quick refresher course. You will learn about installing python, about `jupyter notebooks`. By the end of this thing, you'll know enough to get going with the course.
+* **[Before week 1: Python BootCamp.](https://github.com/suneman/socialdata2026/blob/main/lectures/PythonBootcamp.ipynb)** Python is the key tool we use in this class. If you don't feel 100% comfortable with Python, this notebook offers a quick refresher course. You will learn about installing python, about `jupyter notebooks`. By the end of this thing, you'll know enough to get going with the course.
 
-    * Reading I: [This `pandas` Tutorial](). Just work through the examples in your own Jupyter Notebook.
+    * Reading I: [This `pandas` Tutorial](https://pandas.pydata.org/pandas-docs/stable/user_guide/10min.html). Just work through the examples in your own Jupyter Notebook.
 
-* **[Week 1: Introduction.]()** This week is all about getting started. It's a light load, since we want everyone to get a good start, especially if you're not a Python Ninja, just yet. Thus, there's room for prep, making sure you're all on top of Python, etc. 
+* **[Week 1: Introduction.](https://github.com/suneman/socialdata2026/blob/main/lectures/Week1.ipynb)** This week is all about getting started. It's a light load, since we want everyone to get a good start, especially if you're not a Python Ninja, just yet. Thus, there's room for prep, making sure you're all on top of Python, etc. 
 
     * Reading: We'll be looking into crime patterns. You may optionally take a look at [this article](https://www.science.org/content/article/can-predictive-policing-prevent-crime-it-happens) from Science Magazine to get a bit deeper sense of the topic.
     * **Note**: To run a notebook you first need to [download it](https://stackoverflow.com/questions/45622602/how-to-save-jupyter-notebooks-from-github).
