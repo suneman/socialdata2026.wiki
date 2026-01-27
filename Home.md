@@ -1,0 +1,24 @@
+## Intro
+
+Welcome to the wiki for the course [_Social data analysis and visualization_ (02806)](https://kurser.dtu.dk/course/2024-2025/02806) offered by the [Technical University of Denmark](http://www.dtu.dk). This is the main page, where you can access the weekly exercises. If you take a look in the side-bar, you can read about the administrative details (including a very useful course overview), assignments, books, and more.
+
+The class is taught flipped classroom style, where the the lecture and homework elements of a course are reversed. You'll be able to view short video lectures before (or during) the class session, so in-class time can be devoted to exercises, projects, or discussions. Check out the first lecture to learn more.
+
+Practical Info:
+ * **Class location**: Building 306, Auditorium 032
+ * **Timing**: Classes start Tuesdays at 9:00
+ * **Equipment**: You will need *a laptop work on* and *headphones*.
+ * **Communication**: Is via Teams, you can find a link to the Teams space on DTU Learn.
+
+For details on deadlines, etc, check out the [course overview](https://github.com/suneman/socialdata2026/wiki/Course-Overview).
+
+## Lectures
+
+* **[Before week 1: Python BootCamp.]()** Python is the key tool we use in this class. If you don't feel 100% comfortable with Python, this notebook offers a quick refresher course. You will learn about installing python, about `jupyter notebooks`. By the end of this thing, you'll know enough to get going with the course.
+
+    * Reading I: [This `pandas` Tutorial](). Just work through the examples in your own Jupyter Notebook.
+
+* **[Week 1: Introduction.]()** This week is all about getting started. It's a light load, since we want everyone to get a good start, especially if you're not a Python Ninja, just yet. Thus, there's room for prep, making sure you're all on top of Python, etc. 
+
+    * Reading: We'll be looking into crime patterns. You may optionally take a look at [this article](https://www.science.org/content/article/can-predictive-policing-prevent-crime-it-happens) from Science Magazine to get a bit deeper sense of the topic.
+    * **Note**: To run a notebook you first need to [download it](https://stackoverflow.com/questions/45622602/how-to-save-jupyter-notebooks-from-github).
