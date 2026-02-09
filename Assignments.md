@@ -15,7 +15,7 @@ The lectures in this class run over 8 weeks. Each week, we will post a number of
 There's a separate groups page, but I'm reproducing the info here because sometimes some of you don't read that page 
 
 ## Formalia regarding Assignment 1
-*We will be grading your .ipynb file, it should be uploaded via [probably DTU Learn]*
+*We will be grading your .ipynb file, it should be uploaded via DTU Learn*. You'll need to join a group first.
 
 * For the delivery:
 
@@ -36,8 +36,10 @@ Some useful tips:
 * Format your plots properly. **Axes must be labeled**, make sure there's text explaining the figure, etc.
 * Be precise, write as objectively as possible - if you make an observation, support it with data and theory.
 
+```
 ## Formalia regarding Assignment 2
 
 * You're handing in a website, so simply hand in a text file with a link to the website on DTU Learn.
 * There's detailed list of requirements for the website on the [Week 8](https://github.com/suneman/socialdata2025/blob/main/lectures/Week8.ipynb) notebook, make sure you read each and every bullet point for max points.
 * Remember that because the website is on GitHub we can check the timestamps of when files were changed/uploaded - so don't update the site after the deadline.
+```
