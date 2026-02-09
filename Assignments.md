@@ -12,6 +12,8 @@ The lectures in this class run over 8 weeks. Each week, we will post a number of
 * It is possible to have fewer than 3 group members, but **we judge all reports the same**, so being 3 in a group decreases the amount of writing you have to do.
 * **Remember to write a final section at the end of the report specifying the contributions of the various group members.** I recommend calling that section "Contributions".
 
+There's a separate groups page, but I'm reproducing the info here because sometimes some of you don't read that page 
+
 ## Formalia regarding Assignment 1
 *We will be grading your .ipynb file, it should be uploaded via [probably DTU Learn]*
 
