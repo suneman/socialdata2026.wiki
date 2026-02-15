@@ -28,6 +28,6 @@ For details on deadlines, etc, check out the [course overview](https://github.co
     
     * Reading: No reading this week. Just fun with coding.
 
-  * **[Week 3: Visualization theory and practice.](https://nbviewer.org/github/suneman/socialdata2026/blob/main/lectures/Week3.ipynb)** This week we go deeper into both data analysis and visualization theory. You'll start by exploring how crime profiles differ across SF's police districts using conditional probabilities, then discover why summary statistics can be misleading through Anscombe's quartet and the Datasaurus Dozen. After that, we dig into visualization theory — reading from *Data Analysis with Open Source Tools* (DAOST), and put it into practice by recreating classic plot types (jitter plots, histograms, KDEs, probability plots, box plots) using the crime data.
+* **[Week 3: Visualization theory and practice.](https://nbviewer.org/github/suneman/socialdata2026/blob/main/lectures/Week3.ipynb)** This week we go deeper into both data analysis and visualization theory. You'll start by exploring how crime profiles differ across SF's police districts using conditional probabilities, then discover why summary statistics can be misleading through Anscombe's quartet and the Datasaurus Dozen. After that, we dig into visualization theory — reading from *Data Analysis with Open Source Tools* (DAOST), and put it into practice by recreating classic plot types (jitter plots, histograms, KDEs, probability plots, box plots) using the crime data.
 
-      * Reading: DAOST Chapter 2 (available on Teams under `Shared: Documents > General`).
+    * Reading: DAOST Chapter 2 (available on Teams under `Shared: Documents > General`).
