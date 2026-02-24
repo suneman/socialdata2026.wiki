@@ -26,7 +26,7 @@ There's a separate groups page, but I'm reproducing the info here because someti
 Some useful tips:
 
 * To help us navigate the Notebook, it's a good idea to **repeat the question** you're answering and to **be consistent in your formatting**.
-* ![#c5f015](https://placehold.co/15x15/c5f015/c5f015.png) Format your plots properly. **Axes must be labeled**, make sure there's text explaining the figure, etc.![#c5f015](https://placehold.co/15x15/c5f015/c5f015.png)
+* ![#FFFF00](https://placehold.co/15x15/c5f015/c5f015.png) Format your plots properly. **Axes must be labeled**, make sure there's text explaining the figure, etc.![#FFFF00](https://placehold.co/15x15/FFFF00/FFFF00.png)
 * Try to control the length of your notebook. While grading, we look at how you prioritize material and express yourself clearly and succinctly. 
 * Answering "yes" or "no" to questions is not sufficient. The questions are an invitation for you to reflect on *why*.
 * Make sure you **comment your figures** and explain which information you're able to extract from them even if it's not explicitly asked. 
