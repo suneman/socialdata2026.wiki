@@ -12,6 +12,11 @@ Practical Info:
 
 For details on deadlines, etc, check out the [course overview](https://github.com/suneman/socialdata2026/wiki/Course-Overview).
 
+## Assignments
+
+* You can find Assignment 1 [here](https://github.com/suneman/socialdata2026/blob/main/assignments/Assignment1.ipynb).
+
+
 ## Lectures
 
 * **[Before week 1: Python BootCamp.](https://github.com/suneman/socialdata2026/blob/main/lectures/PythonBootcamp.ipynb)** Python is the key tool we use in this class. If you don't feel 100% comfortable with Python, this notebook offers a quick refresher course. You will learn about installing python, about `jupyter notebooks`. By the end of this thing, you'll know enough to get going with the course.
