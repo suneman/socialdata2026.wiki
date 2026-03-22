@@ -51,3 +51,8 @@ For details on deadlines, etc, check out the [course overview](https://github.co
 * **[Week 7: Building Your Website.](https://suneman.github.io/socialdata2026/lectures/Week7.html)** ([notebook](https://github.com/suneman/socialdata2026/blob/main/lectures/Week7.ipynb)) A change of pace this week! No data analysis, no new plot types. Instead, you'll build a free website on GitHub Pages. It's going to be a place where you can publish your interactive visualizations and, starting next week, tell data stories. You'll get inspired by professional data viz sites, play with HTML in the notebook, set up your GitHub Pages repo, export your Plotly/Folium/matplotlib visualizations onto the web, and use iterative LLM prompting to design a polished site. By the end, you'll have a live site at `USERNAME.github.io` with interactive content.
 
     * Reading: No reading this week, just fun with creating a website.
+
+* **[Week 8: Data Story Micro-Project.](https://suneman.github.io/socialdata2026/lectures/Week8.html)** ([notebook](https://github.com/suneman/socialdata2026/blob/main/lectures/Week8.ipynb)) A dress rehearsal for the final project. You'll finish the Segel & Heer paper (sections 4–6) and learn about narrative genres and design patterns, then put it all together by creating a short data story — a magazine-style narrative piece about SF crime, published on your GitHub Pages site. Three visualizations (one static, one map, one interactive Plotly), keeping the word count down, and shining a critical light on what your data can and can't show.
+
+    * Reading: Segel & Heer, [Narrative Visualization: Telling Stories with Data](http://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf), sections 4–6.
+
