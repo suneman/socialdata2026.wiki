@@ -36,10 +36,8 @@ Some useful tips:
 * The notebook is designed to contain your code, so do include it. But do keep it short & neat. Make sure that your notebook does not contain irrelevant output, e.g. unnecessary print, etc.
 * Be precise, write as objectively as possible - if you make an observation, support it with data and theory.
 
-<!---
+
 ## Formalia regarding Assignment 2
 
 * You're handing in a website, so simply hand in a text file with a link to the website on DTU Learn.
-* There's detailed list of requirements for the website on the [Week 8](https://github.com/suneman/socialdata2025/blob/main/lectures/Week8.ipynb) notebook, make sure you read each and every bullet point for max points.
-* Remember that because the website is on GitHub we can check the timestamps of when files were changed/uploaded - so don't update the site after the deadline.
---->
+* Remember that because the website is on GitHub we can check the timestamps of when files were changed/uploaded. So don't update the site after the deadline.
