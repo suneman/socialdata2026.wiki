@@ -15,7 +15,7 @@ For details on deadlines, etc, check out the [course overview](https://github.co
 ## Assignments
 
 * You can find Assignment 1 [here](https://github.com/suneman/socialdata2026/blob/main/assignments/Assignment1.ipynb).
-
+* You can find Assignment 1 [here](https://github.com/suneman/socialdata2026/blob/main/assignments/Assignment2.ipynb).
 
 ## Lectures
 
