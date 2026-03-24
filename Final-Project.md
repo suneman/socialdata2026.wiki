@@ -38,7 +38,7 @@ The first part of the final project is an **1 minute movie**, which should expla
   - What is the idea? 
   - Which datasets do you need to explore the idea?,
   - Why is it interesting?
-* A mock up of the visualization that you wish to build. (Anything is fine here. Pen and paper, MS Paint, Inkscape, D3, Midjourney (or any other LLM), anything is OK). 
+* A mock up of the visualization that you wish to build. (Anything is fine here. Pen and paper, MS Paint, Inkscape, D3, LLMs, anything is OK). 
 * Make sure you answer the questions
   - What genre is it? (for *Genres*, see section 4.3 of the Segel and Heer paper)
   - Why is that genre right for telling the story you want to communicate with the data
